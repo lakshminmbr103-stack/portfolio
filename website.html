@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lakshmi's Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#1e293b,#0f172a);
+}
+
+header h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.3rem;
+    color:#cbd5e1;
+}
+
+.btn{
+    margin-top:25px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(15,23,42,0.95);
+    padding:15px;
+    text-align:center;
+    z-index:100;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:500;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#38bdf8;
+}
+
+.about, .education, .experience, .contact{
+    background:#1e293b;
+    margin:20px 0;
+    border-radius:15px;
+    padding:30px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill-card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+}
+
+.contact a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <h1>Hello, I'm Lakshmi</h1>
+    <p>MBA Student | Aspiring Marketing Professional</p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+</header>
+
+<section id="about">
+    <div class="about">
+        <h2>About Me</h2>
+        <p>
+            I am an MBA student passionate about marketing, sales, business strategy,
+            and digital transformation. I enjoy solving business challenges,
+            conducting market research, and creating innovative solutions.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <div class="education">
+        <h2>Education</h2>
+        <p><strong>MBA</strong> – Rajagiri Business School</p>
+        <br>
+        <p><strong>Bachelor's Degree</strong> – Add your details here</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills">
+        <div class="skill-card">Marketing</div>
+        <div class="skill-card">Sales</div>
+        <div class="skill-card">Market Research</div>
+        <div class="skill-card">MS Excel</div>
+        <div class="skill-card">PowerPoint</div>
+        <div class="skill-card">Data Analysis</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>Women Entrepreneur Digital Literacy Project</h3>
+            <p>
+                Worked with Rajagiri outREACH to improve digital literacy
+                among women entrepreneurs using Design Thinking methodology.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Marketing Research Project</h3>
+            <p>
+                Conducted market analysis and consumer behavior research
+                to identify business opportunities.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="experience">
+    <div class="experience">
+        <h2>Experience</h2>
+
+        <h3>Sales Intern</h3>
+        <p>
+            Conducted customer follow-up calls, interacted with customers,
+            assisted in sales activities, and maintained customer relationships.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact">
+        <h2>Contact Me</h2>
+
+        <p>Email: yourmail@example.com</p>
+        <br>
+        <p>LinkedIn: <a href="#">Add your LinkedIn link</a></p>
+        <br>
+        <p>GitHub: <a href="#">Add your GitHub link</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Lakshmi | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
